@@ -10,6 +10,7 @@ Welcome to the OpenIAB wiki!
 
 ## For Store Developers
 * [What is an Open Store?](What-is-an-Open-Store%3F)
+* [How to become an Open Store](How-To-become-an-Open-Store)
 
 ## For Contributors
 
