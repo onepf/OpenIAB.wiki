@@ -6,6 +6,7 @@ Welcome to the OpenIAB wiki!
 * [How To support Samsung Apps](How-To-support-Samsung-Apps)
 * [How To support Amazon Appstore](How-To-support-Amazon-Appstore)
 * [How To support Nokia Store](How-To-support-Nokia-Store)
+* [How To support Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
 
 ## For Store Developers
 
