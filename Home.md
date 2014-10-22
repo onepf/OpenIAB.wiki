@@ -9,6 +9,7 @@ Welcome to the OpenIAB wiki!
 * [How To support Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
 
 ## For Store Developers
+* [What is an Open Store?](What-is-an-Open-Store%3F)
 
 ## For Contributors
 
