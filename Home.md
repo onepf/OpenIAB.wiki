@@ -8,3 +8,12 @@ Welcome to the OpenIAB wiki!
 ## For Store Developers
 
 ## For Contributors
+
+
+License
+=====
+Source code of the OpenIAB library and the samples is available under the terms of the Apache License, Version 2.0:
+http://www.apache.org/licenses/LICENSE-2.0
+
+The OpenIAB API specification and the related texts are available under the terms of the Creative Commons Attribution 2.5 license:
+http://creativecommons.org/licenses/by/2.5/
