@@ -1,2 +1,2 @@
-OPF Trivial Drive
-Yandex.Store
+OPF Trivial Drive published in
+* Yandex.Store
