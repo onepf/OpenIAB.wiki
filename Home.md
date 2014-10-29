@@ -5,12 +5,14 @@ Welcome to the OpenIAB wiki!
 * OpenIAB: what it is not
 
 ## For Application Developers
-* [How To add OpenIAB into an app](How-To-add-OpenIAB-into-an-app)
-* [How To support Google Play and Open Stores (Appland, AppMall, Aptoide, SlideME, Yandex.Store)](Google-Play,-Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store)
-* [How To support Samsung Apps](How-To-support-Samsung-Apps)
-* [How To support Amazon Appstore](How-To-support-Amazon-Appstore)
-* [How To support Nokia Store](How-To-support-Nokia-Store)
-* [How To support Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
+[How To add OpenIAB into an app](How-To-add-OpenIAB-into-an-app)
+
+### How to support
+* [Google Play and Open Stores (Appland, AppMall, Aptoide, SlideME, Yandex.Store)](Google-Play,-Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store)
+* [Samsung Apps](How-To-support-Samsung-Apps)
+* [Amazon Appstore](How-To-support-Amazon-Appstore)
+* [Nokia Store](How-To-support-Nokia-Store)
+* [Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
 
 ## For Store Developers
 * [What is an Open Store?](What-is-an-Open-Store%3F)
