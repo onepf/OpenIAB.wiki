@@ -14,7 +14,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 
 ### How to add support for
 * [Google Play] (Google-Play)
-* [Open Stores] (Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store)
+* [Open Stores: Appland, AppMall, Aptoide, SlideME, Yandex.Store] (Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store)
 * [Samsung Apps](How-To-support-Samsung-Apps)
 * [Amazon Appstore](How-To-support-Amazon-Appstore)
 * [Nokia Store](How-To-support-Nokia-Store)
