@@ -6,8 +6,8 @@ Welcome to the OpenIAB wiki!
 OpenIAB is an open source library which provides an easy way for the developers to develop their apps/games in a way that one APK will work in all the stores and automatically use the right in-app purchase API under each store. OpenIAB also provides an open in-app billing API that stores could implement to support all the built APK files using this library. 
 Currently there are alreay 5 stores that support the Open API: <a href="http://store.yandex.com/">Yandex.Store</a>,  <a href="http://slideme.org/">SlideME</a>, <a href="http://www.appland.se/">Appland</a>, <a href="http://www.aptoide.com/">Aptoide</a> and <a href="http://www.openmobileww.com/#!appmall/cunq">AppMall</a>. The open stores don't need extra libraries to be included with your project, only OpenIAB is required to support all of them.
 
-How OpenIAB Works
-Basic princeples
+* How OpenIAB Works
+* Basic principles
 
 ## For Application Developers
 [How To add OpenIAB into an app](How-To-add-OpenIAB-into-an-app)
