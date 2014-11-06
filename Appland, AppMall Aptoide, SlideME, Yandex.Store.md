@@ -1,16 +1,20 @@
-1. Add the corresponding billing permissions
+It is a general instruction how to support the Open Stores. For more specific information, please visit the corresponding store page.
+
+1. Add the billing permission
 
     ```xml
-    <uses-permission android:name="com.android.vending.BILLING" />
     <uses-permission android:name="org.onepf.openiab.permission.BILLING" />
     ```
 
-2. Provide your public keys
+2. Provide your public keys for required stores
 
     ```java
     OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
-    builder.addStoreKey(OpenIabHelper.NAME_GOOGLE, googleBase64EncodedPublicKey);
-    builder.addStoreKey(OPEN_STORE_NAME, openStoreBase64EncodedPublicKey);
+    builder.addStoreKey(OpenIABHelper.NAME_APPMALL, appmallPublicKey)
+    builder.addStoreKey(OpenIABHelper.NAME_APPLAND, applandPublicKey);
+    builder.addStoreKey(OpenIABHelper.NAME_APTOIDE, aptoidePublicKey);
+    builder.addStoreKey(OpenIABHelper.NAME_SLIDEME, slidemePublicKey);
+    builder.addStoreKey(OpenIABHelper.NAME_YANDEX, yandexPublicKey);
     mHelper = new OpenIabHelper(this, builder.build());
     ```
     otherwise verify purchases on your server side.
@@ -23,17 +27,10 @@
     OpenIabHelper.mapSku(SKU_INFINITE_GAS, OpenIabHelper.STORE_NAME, "org.onepf.trivialdrive.storename.infinite_gas");
     ```
 
-4. In the proguard configuration file
-
-    ```proguard
-     # GOOGLE
-     -keep class com.android.vending.billing.**
-     ```
-
-5. To test .apk with Google Play please ensure
-    - your .apk is submitted to Google Play Developer Console
+4. To test .apk, please ensure
+    - your .apk is submitted to the Developer Console
     - your .apk is signed by the production key
-    - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to Developer Console
+    - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to the Developer Console
 
 
 Receipt Verification on Server
@@ -60,4 +57,6 @@ Receipt Verification on Server
             // … further code ...
         }
     }
-    ```
+    ``` 
+
+    or use store-specific methods.
