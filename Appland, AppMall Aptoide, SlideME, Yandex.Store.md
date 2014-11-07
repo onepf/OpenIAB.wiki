@@ -59,4 +59,7 @@ Receipt Verification on Server
     }
     ``` 
 
-    or use store-specific methods.
+    or use store-specific methods: 
+
+    * [for Yandex.Store](https://tech.yandex.ru/store/doc/subscription-docpage/)
+    * tbc
