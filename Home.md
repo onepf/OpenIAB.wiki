@@ -20,6 +20,9 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Nokia Store](How-To-support-Nokia-Store)
 * [Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
 
+
+### How to test with
+
 ## For Store Developers
 * [What is an Open Store?](What-is-an-Open-Store%3F)
 * [How to become an Open Store](How-To-become-an-Open-Store)
