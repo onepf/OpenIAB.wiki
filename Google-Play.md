@@ -1,4 +1,4 @@
-#How To add
+# In the Code
 
 1. Add the corresponding billing permission
 
@@ -6,14 +6,39 @@
     <uses-permission android:name="com.android.vending.BILLING" />
     ```
 
-2. Provide your public key
+2. If you want to delegate purchase verification to the library, set ```VERIFY_EVERYTHING``` and add your public key
 
     ```java
     OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
+    builder.setVerifyMode(OpenIabHelper.Options.VERIFY_EVERYTHING);
     builder.addStoreKey(OpenIabHelper.NAME_GOOGLE, googlePlayPublicKey);
     mHelper = new OpenIabHelper(this, builder.build());
     ```
-    otherwise [verify purchases on your server side](#Receipt-Verification-on-Server).
+
+    Or   
+if you don't want to, we strongly recommend you to verify purchases on a server side. 
+To do it, create ```OpenIabHelper``` with Skip signature verification" option and no public key. If you specify no public keys and forget VERIFY_SKIP option, an IllegalArgumentException will be thrown
+
+    ```java
+    OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
+    builder.setVerifyMode(OpenIabHelper.Options.VERIFY_SKIP);
+    mHelper = new OpenIabHelper(context, builder.build());
+    ```
+
+    Then get receipt data and signature from Purchase object and send it to your server
+
+    ```java
+    new IabHelper.OnIabPurchaseFinishedListener() {
+        public void onIabPurchaseFinished(IabResult result, Purchase purchase) {
+            // … different result checks ...
+            String receiptData = purchase.getOriginalJson();
+            String receiptSignature = purchase.getSignature();
+            String storeName = purchase.getAppstoreName();
+            String urlToContent  = yourRequestReceiptVerificationOnServer(receiptData, receiptSignature, storeName);
+            // … further code ...
+        }
+    }
+    ```
 
 3. Map the SKUs if they are different for the supported stores
 
@@ -29,34 +54,7 @@
      -keep class com.android.vending.billing.**
      ```
 
-### Receipt Verification on Server
-
-1. Create OpenIabHelper with "Skip signature verification" option and no public keys. If you specify no public keys and forget VERIFY_SKIP option, an IllegalArgumentException will be thrown
-
-    ```java
-    OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
-    builder.setVerifyMode(OpenIabHelper.Options.VERIFY_SKIP);
-    mHelper = new OpenIabHelper(context, builder.build());
-    ```
-
-2. Get receipt data and signature from Purchase object and send it to your server
-
-    ```java
-    new IabHelper.OnIabPurchaseFinishedListener() {
-        public void onIabPurchaseFinished(IabResult result, Purchase purchase) {
-            // … different result checks ...
-            String receiptData = purchase.getOriginalJson();
-            String receiptSignature = purchase.getSignature();
-            String storeName = purchase.getAppstoreName();
-            String urlToContent  = yourRequestReceiptVerificationOnServer(receiptData, receiptSignature, storeName);
-            // … further code ...
-        }
-    }
-    ```
-
-or use the following methods 
-
-### How To test
+# How To test
 To test .apk, please ensure
 
     - your .apk is submitted to Google Play Developer Console
