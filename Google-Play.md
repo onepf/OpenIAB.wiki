@@ -1,3 +1,5 @@
+#How To add
+
 1. Add the corresponding billing permission
 
     ```xml
@@ -11,7 +13,7 @@
     builder.addStoreKey(OpenIabHelper.NAME_GOOGLE, googlePlayPublicKey);
     mHelper = new OpenIabHelper(this, builder.build());
     ```
-    otherwise verify purchases on your server side.
+    otherwise [verify purchases on your server side](#Receipt-Verification-on-Server).
 
 3. Map the SKUs if they are different for the supported stores
 
@@ -27,14 +29,7 @@
      -keep class com.android.vending.billing.**
      ```
 
-5. To test .apk, please ensure
-    - your .apk is submitted to Google Play Developer Console
-    - your .apk is signed by the production key
-    - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to Developer Console
-
-
-Receipt Verification on Server
----------------------
+### Receipt Verification on Server
 
 1. Create OpenIabHelper with "Skip signature verification" option and no public keys. If you specify no public keys and forget VERIFY_SKIP option, an IllegalArgumentException will be thrown
 
@@ -60,3 +55,10 @@ Receipt Verification on Server
     ```
 
 or use the following methods 
+
+### How To test
+To test .apk, please ensure
+
+    - your .apk is submitted to Google Play Developer Console
+    - your .apk is signed by the production key
+    - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to Developer Console
