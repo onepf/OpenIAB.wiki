@@ -17,7 +17,7 @@
 
     Or   
 if you don't want to, we strongly recommend you to verify purchases on a server side. 
-To do it, create ```OpenIabHelper``` with Skip signature verification" option and no public key. If you specify no public keys and forget VERIFY_SKIP option, an IllegalArgumentException will be thrown
+To do it, create ```OpenIabHelper``` with ```VERIFY_SKIP``` option and no public key. If you specify no public keys and forget ```VERIFY_SKIP``` option, an IllegalArgumentException will be thrown
 
     ```java
     OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
@@ -54,7 +54,7 @@ To do it, create ```OpenIabHelper``` with Skip signature verification" option an
      -keep class com.android.vending.billing.**
      ```
 
-# How To test
+# Test
 To test .apk, please ensure
 
     - your .apk is submitted to Google Play Developer Console
