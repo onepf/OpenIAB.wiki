@@ -4,4 +4,4 @@
 | Aptoide  |   |   |   |   |
 | AppMall   |   |   |   |   |
 | SlideME  |   |   |   |   |
-| Yandex.Store  | http://store.yandex.com/  |  https://developer.store.yandex.com |   |   |
+| Yandex.Store  | http://store.yandex.com  |  https://developer.store.yandex.com |   |   |
