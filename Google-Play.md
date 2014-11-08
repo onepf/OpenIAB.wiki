@@ -6,7 +6,7 @@
     <uses-permission android:name="com.android.vending.BILLING" />
     ```
 
-2. If you want to delegate purchase verification to the library, set ```VERIFY_EVERYTHING``` and add your public key
+2. If you want to delegate purchase verification to the library, set ```verifyMode``` to **VERIFY_EVERYTHING** and add your public key
 
     ```java
     OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
@@ -16,8 +16,8 @@
     ```
 
     Or   
-if you don't want to, we strongly recommend you to verify purchases on a server side. 
-To do it, create ```OpenIabHelper``` with ```VERIFY_SKIP``` option and no public key. If you specify no public keys and forget ```VERIFY_SKIP``` option, an IllegalArgumentException will be thrown
+if you don't want to keep public keys in the code, we strongly recommend you to verify purchases on a server side using Google Play Developer API.
+To do it, create ```OpenIabHelper``` with **VERIFY_SKIP** option and no public key.
 
     ```java
     OpenIabHelper.Options.Builder builder = new OpenIabHelper.Options.Builder();
@@ -25,17 +25,15 @@ To do it, create ```OpenIabHelper``` with ```VERIFY_SKIP``` option and no public
     mHelper = new OpenIabHelper(context, builder.build());
     ```
 
-    Then get receipt data and signature from Purchase object and send it to your server
+    Then in the callback in case of success, just sent
 
     ```java
     new IabHelper.OnIabPurchaseFinishedListener() {
         public void onIabPurchaseFinished(IabResult result, Purchase purchase) {
-            // … different result checks ...
-            String receiptData = purchase.getOriginalJson();
-            String receiptSignature = purchase.getSignature();
-            String storeName = purchase.getAppstoreName();
-            String urlToContent  = yourRequestReceiptVerificationOnServer(receiptData, receiptSignature, storeName);
-            // … further code ...
+            if(result.isOK)
+            if (storeName.equals(OpenIABHelper.NAME_GOOGLE)) {
+                youMethodToVerifyPurchaseViaServer(purchase);
+            }
         }
     }
     ```
@@ -55,6 +53,7 @@ To do it, create ```OpenIabHelper``` with ```VERIFY_SKIP``` option and no public
      ```
 
 # Test
+
 To test .apk, please ensure
 
     - your .apk is submitted to Google Play Developer Console
