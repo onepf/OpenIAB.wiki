@@ -22,6 +22,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 
 
 ### How to test with
+* [Google Play] (Google-Play#test)
 
 ## For Store Developers
 * [What is an Open Store?](What-is-an-Open-Store%3F)
