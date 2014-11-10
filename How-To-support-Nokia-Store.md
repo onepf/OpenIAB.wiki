@@ -1,3 +1,5 @@
+# In the Code
+
 1. In the AndroidManifest.xml add the corresponding billing permission
 
     ```xml
