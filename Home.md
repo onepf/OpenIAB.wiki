@@ -16,14 +16,15 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Open Stores: Appland, AppMall, Aptoide, SlideME, Yandex.Store] (Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store)
 * [Amazon Appstore](How-To-support-Amazon-Appstore#in-the-code)
 * [Google Play] (Google-Play#in-the-code)
+* [Fortumo (Nook and carrier billing)](Fortumo:-carrier-billing-and-NOOK#in-the-code)
 * [Nokia Store](How-To-support-Nokia-Store#in-the-code)
 * [Samsung Apps](How-To-support-Samsung-Apps#in-the-code)
-* [Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
 
 
 ### How to test with
 * [Amazon Appstore](How-To-support-Amazon-Appstore#test)
 * [Google Play] (Google-Play#test)
+* [Fortumo (Nook and carrier billing)](Fortumo:-carrier-billing-and-NOOK#test)
 * [Nokia Store] (How-To-support-Nokia-Store#test)
 * [Samsung Apps](How-To-support-Samsung-Apps#test)
 
