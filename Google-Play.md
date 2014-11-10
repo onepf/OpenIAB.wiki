@@ -54,8 +54,16 @@ To do it, create ```OpenIabHelper``` with **VERIFY_SKIP** option and no public k
 
 # Test
 
-To test .apk, please ensure
+To test .apk, please ensure that 
+
+* for Google Play environment
 
     - your .apk is submitted to Google Play Developer Console
-    - your .apk is signed by the production key
     - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to Developer Console
+
+* for OpenIAB 
+
+    ```bash
+    # install for Google Play:
+    adb install -i com.android.vending /path/to/YourApp.apk
+    ```
