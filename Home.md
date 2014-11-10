@@ -6,8 +6,8 @@ Welcome to the OpenIAB wiki!
 OpenIAB is an open source library which provides an easy way for the developers to develop their apps/games in a way that one APK will work in all the stores and automatically use the right in-app purchase API under each store. OpenIAB also provides an open in-app billing API that stores could implement to support all the built APK files using this library. 
 Currently there are alreay 5 stores that support the Open API: <a href="http://store.yandex.com/">Yandex.Store</a>,  <a href="http://slideme.org/">SlideME</a>, <a href="http://www.appland.se/">Appland</a>, <a href="http://www.aptoide.com/">Aptoide</a> and <a href="http://www.openmobileww.com/#!appmall/cunq">AppMall</a>. The open stores don't need extra libraries to be included with your project, only OpenIAB is required to support all of them.
 
-* How OpenIAB Works
-* Basic principles
+* [How OpenIAB Works](#how-openiab-works)
+* [Basic principles](#basic-principles)
 
 ## For Application Developers
 [How To add OpenIAB into an app](How-To-add-OpenIAB-into-an-app)
@@ -35,6 +35,26 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 
 ## For Contributors
 * [OPF code style](Code-Style)
+
+How OpenIAB Works
+=====
+1. An Android app developer integrates OpenIAB library in his/her Android code
+2. An Android app developer implements in-app purchases using OpenIAB API (which is very close to Google Play IAB API, just a few changes in source code will be needed)
+3. OpenIAB Lib detects which app store installed the app
+4. OpenIAB Lib redirects in-app purchase calls to the corresponding app store IAB API (OpenIAB Lib wraps IAB APIs of severall apstores)
+5. All In-App Billing logic is handled by the corresponding app store, OpenIAB has no code to process in-app purchases and has no UI, it just wraps In-App Billing APIs of different stores in one library
+
+<img src="http://www.onepf.org/img/openiabdiagram1.png">
+
+<img src="http://www.onepf.org/img/openiabdiagram2.png">
+
+
+Basic Principles
+=====
+* **As close to Google Play In-app Billing API as possible** - we optimize the OpenIAB library by the following parameter "lines on code you need to change in an app that already works in Google Play to make it working in all the appstores"
+* **One APK works in all app stores** - OpenIAB chooses proper billing method automatically or follows your requirements
+* **Open In-App Billing protocol** - OpenIAB is designed to provide a lightweight solution that supports hundreds of appstores. When app store implements OpenIAB protocol on app store side all applications with OpenIAB become fully compatible with new app store without recompiling.
+* **No middle man**
 
 License
 =====
