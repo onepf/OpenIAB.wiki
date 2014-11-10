@@ -13,11 +13,11 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 [How To add OpenIAB into an app](How-To-add-OpenIAB-into-an-app)
 
 ### How to add support for
-* [Google Play] (Google-Play#in-the-code)
 * [Open Stores: Appland, AppMall, Aptoide, SlideME, Yandex.Store] (Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store)
-* [Samsung Apps](How-To-support-Samsung-Apps)
 * [Amazon Appstore](How-To-support-Amazon-Appstore#in-the-code)
+* [Google Play] (Google-Play#in-the-code)
 * [Nokia Store](How-To-support-Nokia-Store#in-the-code)
+* [Samsung Apps](How-To-support-Samsung-Apps#in-the-code)
 * [Fortumo (Nook and carrier billing)](How-to-support-Fortumo)
 
 
@@ -25,6 +25,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Amazon Appstore](How-To-support-Amazon-Appstore#test)
 * [Google Play] (Google-Play#test)
 * [Nokia Store] (How-To-support-Nokia-Store#test)
+* [Samsung Apps](How-To-support-Samsung-Apps#test)
 
 ## For Store Developers
 * [What is an Open Store?](What-is-an-Open-Store%3F)
