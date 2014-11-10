@@ -11,7 +11,8 @@
     ```java
     OpenIabHelper.mapSku(SKU_PREMIUM, OpenIabHelper.NAME_NOKIA, "1023608");
     OpenIabHelper.mapSku(SKU_GAS, OpenIabHelper.NAME_NOKIA, "1023609");
-    OpenIabHelper.mapSku(SKU_INFINITE_GAS, OpenIabHelper.NAME_NOKIA, "1023610");
+    // subs are not supported
+    // OpenIabHelper.mapSku(SKU_INFINITE_GAS, OpenIabHelper.NAME_NOKIA, "1023610");
     ```
 
 3. In the proguard configuration file
@@ -23,8 +24,9 @@
 
 # Test
 
- To test your .apk with Nokia Store, install your .apk with special option to help OpenIAB choose Nokia protocol
+To test .apk, please ensure that 
 
+* for OpenIAB 
 
     ```bash
     # install for Nokia Store:
