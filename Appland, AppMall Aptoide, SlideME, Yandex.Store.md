@@ -1,5 +1,7 @@
 It is a general instruction how to support the Open Stores. For more specific information, please visit the corresponding store page.
 
+# In the Code
+
 1. Add the billing permission
 
     ```xml
@@ -27,14 +29,25 @@ It is a general instruction how to support the Open Stores. For more specific in
     OpenIabHelper.mapSku(SKU_INFINITE_GAS, OpenIabHelper.STORE_NAME, "org.onepf.trivialdrive.storename.infinite_gas");
     ```
 
-4. To test .apk, please ensure
-    - your .apk is submitted to the Developer Console
-    - your .apk is signed by the production key
-    - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to the Developer Console
+# Test
 
+* For store environment
 
-Receipt Verification on Server
----------------------
+    To test .apk, please ensure
+
+        - your .apk is submitted to the Developer Console
+        - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to the Developer   Console
+
+* For OpenIAB 
+
+    ```bash
+    # install for Open Store:
+    adb install -i store_package_name /path/to/YourApp.apk
+    ```
+
+e.g. store_package_name can be com.yandex.store, cm.aptoide.pt.
+
+# Receipt Verification on Server
 
 1. Create OpenIabHelper with "Skip signature verification" option and no publicKeys. If you specify no publicKeys and forget VERIFY_SKIP option, an IllegalArgumentException will be thrown
 
