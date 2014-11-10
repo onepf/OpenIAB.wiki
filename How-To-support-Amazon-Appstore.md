@@ -1,3 +1,5 @@
+# In the Code
+
 1. In the AndroidManifest.xml declare the receiver
 
     ```xml
@@ -32,12 +34,18 @@ Remember, the SKUs must be unique across your Amazon developer account.
 
 4. If OpenIAB is added as library project, the build path should contain Amazon SDK in-app-purchasing-1.0.3.jar.
 
-5. To test .apk with Amazon SDK Tester some steps are needed:
+# Test
+
+To test .apk with Amazon SDK Tester
+
+* for Amazond Tester environment
 
     - Download and install Amazon SDK Tester from Amazon website
     - Download JSON with in-app products from Amazon Developer Console and put JSON with in-app products to /mnt/sdcard
-    - Install your .apk with special option to help OpenIAB choose Amazon protocol
+
+* for OpenIAB
+
     ```bash
-    # install for Amazon SDK Tester:
+    # install for Amazon
     adb install -i com.amazon.venezia /path/to/YourApp.apk
     ```
