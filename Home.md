@@ -1,4 +1,4 @@
-Welcome to the OpenIAB wiki!
+Welcome to the OpenIAB wiki!   
 
 ## About OpenIAB
 ### OpenIAB - Open In-App Billing
