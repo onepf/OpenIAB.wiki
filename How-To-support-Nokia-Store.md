@@ -20,9 +20,11 @@
     # NOKIA
     -keep class com.nokia.payment.iap.aidl.**
     ```
+
 # Test
 
  To test your .apk with Nokia Store, install your .apk with special option to help OpenIAB choose Nokia protocol
+
 
     ```bash
     # install for Nokia Store:
