@@ -21,7 +21,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Samsung Apps](How-To-support-Samsung-Apps#in-the-code)
 
 
-### How to test with
+### Testing
 * [Open Stores: Appland, AppMall, Aptoide, SlideME, Yandex.Store] (Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store#test)
 * [Amazon Appstore](How-To-support-Amazon-Appstore#test)
 * [Google Play] (Google-Play#test)
@@ -33,7 +33,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [What is an Open Store?](What-is-an-Open-Store%3F)
 * [How to become an Open Store](How-To-become-an-Open-Store)
 
-## For Contributors
+## Contributing
 * [OPF code style](Code-Style)
 
 How OpenIAB Works
