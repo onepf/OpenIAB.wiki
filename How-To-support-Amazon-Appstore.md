@@ -3,7 +3,7 @@
 1. In the AndroidManifest.xml declare the receiver
 
     ```xml
-    <receiver android:name="com.amazon.inapp.purchasing.ResponseReceiver">
+    <receiver android:name="com.amazon.device.iap.ResponseReceiver">
         <intent-filter>
             <action
                 android:name="com.amazon.inapp.purchasing.NOTIFY"
