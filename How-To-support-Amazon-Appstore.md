@@ -32,7 +32,7 @@ Remember, the SKUs must be unique across your Amazon developer account.
     -dontoptimize
     ```
 
-4. If OpenIAB is added as library project, the build path should contain Amazon SDK in-app-purchasing-1.0.3.jar.
+4. If OpenIAB is added as library project, the build path should contain Amazon SDK in-app-purchasing-2.0.0.jar.
 
 # Test
 
