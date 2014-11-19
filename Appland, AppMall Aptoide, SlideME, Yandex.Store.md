@@ -75,4 +75,5 @@ e.g. store_package_name can be com.yandex.store, cm.aptoide.pt.
     or use store-specific methods: 
 
     * [for Yandex.Store](https://tech.yandex.ru/store/doc/subscription-docpage/)
-    * tbc
+    * for Appland
+    * ...
