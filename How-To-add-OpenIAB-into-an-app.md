@@ -1,22 +1,5 @@
-<!---
-Download the latest version of OpenIAB.jar from http://www.onepf.org/openiab and attach it to the project.
--->
 1. Clone the library `git clone https://github.com/onepf/OpenIAB.git` and add /library as a Library Project.
 Or download the latest release JAR. 
-
-<!--- or grab via Gradle:
-   ```groovy
-   compile 'org.onepf:openiab:0.9.8'
-   ```
-   or Maven:
-   ```xml
-   <dependency>
-       <groupId>org.onepf</groupId>
-       <artifactId>openiab</artifactId>
-       <version>0.9.8</version>
-   </dependency>
-   ```
--->
 
 2. Map Google Play SKUs to Yandex/Amazon/etc SKUs like this:
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/InAppConfig.java#L63
