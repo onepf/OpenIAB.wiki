@@ -103,6 +103,5 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
 
 10. Troubleshooting: additional logging is very helpful if you are trying to understand what's wrong with configuration or raise an issue:
     ```java
-    helper.enableDebugLogging(true);
+    Logger.setLoggable(true);
     ```
-
