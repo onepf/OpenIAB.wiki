@@ -1,8 +1,24 @@
-1. Clone the library `git clone https://github.com/onepf/OpenIAB.git` and add /library as a Library Project.
-Or download the latest release JAR on https://github.com/onepf/OpenIAB/releases page.
-Or add dependency to your build.gradle    
-    ```xml
-    compile 'org.onepf:openiab:0.9.8'
+1. Add library to your project.
+
+    You can clone the library `git clone https://github.com/onepf/OpenIAB.git` and add /library as a Library Project.
+
+    Or:
+    * Download latest release JAR on https://github.com/onepf/OpenIAB/releases page.
+    * Download dependencies: [fortumo-in-app-9.1.2.jar](https://github.com/onepf/OPF-mvn-repo/raw/master/com/braintree/fortumo-in-app/9.1.2/fortumo-in-app-9.1.2.jar) and [in-app-purchasing-2.0.0.jar](https://github.com/onepf/OPF-mvn-repo/raw/master/com/amazon/in-app-purchasing/2.0.0/in-app-purchasing-2.0.0.jar)
+
+    Or use Gradle: 
+    * Add repository to resolve third party dependencies:
+    ```groovy
+    allprojects {
+        repositories {
+            maven { url 'https://raw.githubusercontent.com/onepf/OPF-mvn-repo/master/' }
+            jcenter()
+        }
+    }
+    ```
+    * Add dependency:
+    ```groovy
+    compile 'org.onepf:openiab:0.9.8.1'
     ```
 
 2. Map Google Play SKUs to Yandex/Amazon/etc SKUs like this:
