@@ -77,3 +77,11 @@ e.g. store_package_name can be com.yandex.store, cm.aptoide.pt.
     * [for Yandex.Store](https://tech.yandex.ru/store/doc/subscription-docpage/)
     * for Appland
     * ...
+
+
+## Store-specific pages
+[Yandex.Store](https://github.com/onepf/OpenIAB/wiki/Yandex.Store)
+[Appland](https://github.com/onepf/OpenIAB/wiki/Appland)
+[Aptoide](https://github.com/onepf/OpenIAB/wiki/Aptoide)
+[AppMall](https://github.com/onepf/OpenIAB/wiki/AppMall)
+[SlideME](https://github.com/onepf/OpenIAB/wiki/SlideME)
