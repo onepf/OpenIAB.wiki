@@ -28,6 +28,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Samsung Apps](How-To-support-Samsung-Apps#test)
 
 ### FAQ
+[The most popular questions and issues](https://github.com/onepf/OpenIAB/wiki/FAQ)
 
 ## For store developers
 * [What is an Open Store?](What-is-an-Open-Store%3F)
