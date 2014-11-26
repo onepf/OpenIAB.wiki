@@ -11,7 +11,7 @@ Do not worry about crashes, the library handles such cases for you, preventing a
 1. If the app manifest doesn't use the required permission, just add it.
 2. If your app was installed before the target store, and the permission, declared by the store, was not granted, then uninstall your app and install it again. Do not use ``-r`` adb option. 
 
-## 2. Setup returned "No suitable appstore was found".
+## 2. Setup returned "No suitable appstore was found"
 ### Explanation
 There is no suitable app stores to provide billing for your application.   
 Currently there 3 ways to say the library how it should work with the supported stores:    
@@ -22,9 +22,11 @@ Currently there 3 ways to say the library how it should work with the supported 
 If your app is supposed to work with store - installers, try to emulate it using adb     
 ``adb install -i storepackage /path/to/yourapk``    
 where ``-i`` makes the system think that a store with the passed name in the installer of your app.    
-Also make sure, that if you've set ``options.availableStoreNames`` \ ``options.availableStores`` and the tested store is not included to any of them, the library will not work with the store.
+Also make sure, that if you've set ``options.availableStoreNames`` \ ``options.availableStores`` and the tested store is not included to any of them, the library will not work with the store.  
+  
+**Note!** Some store do not work with the billing SDK, if the user is not logged in. In terms of the library it means that billing is nor supported for the app.
 
-## 3. Yandex.Store returns "Item not found".
+## 3. Yandex.Store returns "Item not found"
 ### Fix
 1. Declare and active the required SKU in Dev Console.
 2. For test mode add you account to the test ones, for production mode - publish the app.
