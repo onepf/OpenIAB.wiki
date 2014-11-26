@@ -1,7 +1,7 @@
 # Common issues
 
-##SecurityException during a connection attempt
-### Explonation
+## 1. SecurityException during a connection attempt
+### Explanation
 Almost every store requires a certain permission to work with it. If the corresponding permission is not granted, a security exception is thrown by a store. E.g if you don't have a granted pemission for Yandex.Store, the log will show something like
 `` java.lang.SecurityException: Not allowed to bind to service Intent { act=org.onepf.oms.openappstore.BIND cmp=com.yandex.store/.service.YandexStoreService }
              at android.app.ContextImpl.bindService(ContextImpl.java:1508)
