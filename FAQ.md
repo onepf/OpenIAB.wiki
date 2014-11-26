@@ -10,3 +10,16 @@ Do not worry about crashes, the library handles such cases for you, preventing a
 ### Fix
 1. If the app manifest doesn't use the required permission, just add it.
 2. If your app was installed before the target store, and the permission, declared by the store, was not granted, then uninstall your app and install it again. Do not use ``-r`` adb option. 
+
+## 2. Setup returned "No suitable appstore was found".
+### Explanation
+There is no suitable app stores to provide billing for your application.   
+Currently there 3 ways to say the library how it should work with the supported stores:    
+``installer`` - work only with your app installers    
+``installer then best fit`` - if the app installer is null or was uninstalled from the device the next suitable billing provider will be chosen    
+``best fit`` - a choice is based on an options set
+### Fix
+If your app is supposed to work with store - installers, try to emulate it using adb     
+``adb install -i storepackage /path/to/yourapk``    
+where ``-i`` makes the system think that a store with the passed name in the installer of your app.    
+Also make sure, that if you've set ``options.availableStoreNames`` \ ``options.availableStores`` and the tested store is not included to any of them, the library will not work with the store.
