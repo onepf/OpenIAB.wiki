@@ -23,3 +23,8 @@ If your app is supposed to work with store - installers, try to emulate it using
 ``adb install -i storepackage /path/to/yourapk``    
 where ``-i`` makes the system think that a store with the passed name in the installer of your app.    
 Also make sure, that if you've set ``options.availableStoreNames`` \ ``options.availableStores`` and the tested store is not included to any of them, the library will not work with the store.
+
+## 3. Yandex.Store returns "Item not found".
+### Fix
+1. Declare and active the required SKU in Dev Console.
+2. For test mode add you account to the test ones, for production mode - publish the app.
