@@ -1,5 +1,3 @@
-# Common issues
-
 ## 1. SecurityException during a connection attempt
 ### Explanation
 Almost every store requires a certain permission to work with it. If the corresponding permission is not granted, a security exception is thrown by a store. E.g if you don't have a granted pemission for Yandex.Store, the log will show something like
@@ -30,3 +28,14 @@ Also make sure, that if you've set ``options.availableStoreNames`` \ ``options.a
 ### Fix
 1. Declare and active the required SKU in Dev Console.
 2. For test mode add you account to the test ones, for production mode - publish the app.
+
+## 4. Do I need a server purchase verification?
+The short answer is yes.
+
+## 5. What is the correct order of calling OpenIAB methods?
+0. instantiate an ``OpenIABHelper`` instance
+1. call ``setup``
+2. if setup is successful, call ``queryInventory()`` to synchronize user purchases.
+3. if 2. was successful and the obtained inventory contains purchased that need to be consumed, ``consume()`` them.
+4. in case of purchase call ``launchPurchaseFlow`` for the selected item.
+5. if 4. was successful and the item needs to be consumed, consume it.  
