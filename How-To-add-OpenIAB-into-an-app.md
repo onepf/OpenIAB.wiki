@@ -85,7 +85,8 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
 4. Using the ``Options`` object, instantiate `new OpenIabHelper` and call `helper.startSetup()`.
 When setup is done call `helper.queryInventory()`
     ```java
-      helper = new OpenIabHelper(this, options);
+      //to work with Samsung Apps, pass Activity context, in other cases - any context 
+      helper = new OpenIabHelper(context, options);
       helper.startSetup(new IabHelper.OnIabSetupFinishedListener() {
           public void onIabSetupFinished(IabResult result) {
               if (!result.isSuccess()) {
