@@ -22,9 +22,29 @@
     ```
 
 2. Map Google Play SKUs to Yandex/Amazon/etc SKUs like this:
-https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/InAppConfig.java#L63
+https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/InAppConfig.java#L63 
 
-3. Instantiate `new OpenIabHelper` and call `helper.startSetup()`.
+3. Create and set up an ``Options`` object    
+    ```java
+           OpenIabHelper.Options options = new OpenIabHelper.Options.Builder()
+                //set params
+                .build();
+    ```
+   
+   Set **storeSearchStrategy**
+    ```java
+            //only the app installer can be a billing provider, default strategy
+            .setStoreSearchStrategy(OpenIabHelper.Options.SEARCH_STRATEGY_INSTALLER)
+            //or
+            //if the installer was not found, use other options to choose a billing provider
+            .setStoreSearchStrategy(OpenIabHelper.Options.SEARCH_STRATEGY_INSTALLER_THEN_BEST_FIT)
+            //or
+            //do not check installers, other options are used to choose a billing provider
+            .setStoreSearchStrategy(OpenIabHelper.Options.SEARCH_STRATEGY_BEST_FIT)
+            //...
+            .build();
+    ```
+4. Instantiate `new OpenIabHelper` and call `helper.startSetup()`.
 When setup is done call `helper.queryInventory()`
     ```java
       helper = new OpenIabHelper(this, options);
@@ -41,10 +61,10 @@ When setup is done call `helper.queryInventory()`
     ```
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L211
 
-4. Handle the results of `helper.queryInventory()` in an inventory listener and update UI to show what was purchased
+5. Handle the results of `helper.queryInventory()` in an inventory listener and update UI to show what was purchased
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L124
 
-5. To process purchases you need to override `onActivityResult()` of your Activity
+6. To process purchases you need to override `onActivityResult()` of your Activity
     ```java
        @Override
        protected void onActivityResult(int requestCode, int resultCode, Intent data) {
@@ -57,16 +77,16 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
 and handle the results with the listener
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L375
 
-6. If the user has purchased a consumable item, call  ``` helper.consume() ```
+7. If the user has purchased a consumable item, call  ``` helper.consume() ```
 to remove it from the inventory. If it is not removed from the inventory, 
 the store assumes it as a non-consumable item and will not allow it to be purchased more than once.
 Also it will be returned by ``` helper.queryInventory() ``` next time
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L391
 
-7. Specify keys for different stores like this:
+8. Specify keys for different stores like this:
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/InAppConfig.java#L52
 
-8. Add the required permissions to the AndroidManifest.xml
+9. Add the required permissions to the AndroidManifest.xml
 
     ```xml
     <!--all-->
@@ -95,7 +115,7 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
       <uses-feature android:name="android.hardware.telephony" android:required="false"/>
       ```
 
-9. Edit your proguard config file
+10. Edit your proguard config file
 
     ```
     # GOOGLE
@@ -117,7 +137,7 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
     -keep class mp.** { *; }
     ```
 
-10. Troubleshooting: additional logging is very helpful if you are trying to understand what's wrong with configuration or raise an issue:
+11. Troubleshooting: additional logging is very helpful if you are trying to understand what's wrong with configuration or raise an issue:
     ```java
     Logger.setLoggable(true);
     ```
