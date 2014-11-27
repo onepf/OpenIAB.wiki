@@ -44,6 +44,12 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
             //...
             .build();
     ```
+    **Note!**    
+    To emulate an installation from a certain store, use adb
+
+    ```shell
+        adb install -i store_package_to_test /path/to/apk
+    ```
 
     Set available stores to restrict the set of stores to check
     ```java 
