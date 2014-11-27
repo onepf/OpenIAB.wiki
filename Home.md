@@ -8,7 +8,7 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Basic principles](#basic-principles)
 
 ## For application developers
-[How To add OpenIAB into an app](How-To-add-OpenIAB-into-an-app)
+[How To add OpenIAB to an app](How-To-add-OpenIAB-into-an-app)
 
 ### How to add support for
 * [Open Stores: Appland, AppMall, Aptoide, SlideME, Yandex.Store] (Appland,-AppMall-Aptoide,-SlideME,-Yandex.Store#in-the-code)
