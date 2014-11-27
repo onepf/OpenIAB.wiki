@@ -67,8 +67,8 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
            .build();
     ```
 
-    Set preferred store names (works only for store search strategy OpenIabHelper.Options.SEARCH_STRATEGY_BEST_FIT
-    and OpenIabHelper.Options.SEARCH_STRATEGY_INSTALLER_THEN_BEST_FIT)
+    Set preferred store names (works only for store search strategy **OpenIabHelper.Options.SEARCH_STRATEGY_BEST_FIT**
+    and **OpenIabHelper.Options.SEARCH_STRATEGY_INSTALLER_THEN_BEST_FIT**)
 
     ```java
            //string library-specific name - not package! - like OpenIABHelper.NAME_GOOGLE
@@ -76,7 +76,7 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
            //...
            .build();
     ```
-4. Instantiate `new OpenIabHelper` and call `helper.startSetup()`.
+4. Using the ``Options`` object, instantiate `new OpenIabHelper` and call `helper.startSetup()`.
 When setup is done call `helper.queryInventory()`
     ```java
       helper = new OpenIabHelper(this, options);
