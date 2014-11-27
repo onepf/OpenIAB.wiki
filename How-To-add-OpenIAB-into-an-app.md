@@ -31,7 +31,7 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
                 .build();
     ```
    
-   Set **storeSearchStrategy**
+   Set store search strategy
     ```java
             //only the app installer can be a billing provider, default strategy
             .setStoreSearchStrategy(OpenIabHelper.Options.SEARCH_STRATEGY_INSTALLER)
@@ -44,6 +44,26 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
             //...
             .build();
     ```
+    Set available stores to restrict the set of stores to check
+    ```java 
+           //string library-specific names - not packages! - like OpenIABHelper.NAME_GOOGLE
+           .addAvailableStoreNames()
+           //or
+           //pass store objects
+           .addAvailableStores()
+           .build();
+    ```
+    Set verifying mode (applicable only for Google Play, Appland, Aptoide, AppMall, SlideMe, Yandex.Store)
+    ```java
+           //OpenIAB will not work without public RSA keys
+           //purchases will be verified by the library
+           .setVerifyMode(OpenIabHelper.Options.VERIFY_EVERYTHING)
+           //OpenIAB doesn't require public keys to work with store
+           .setVerifyMode(OpenIabHelper.Options.VERIFY_SKIP)
+           //...
+           .build();
+    ```
+
 4. Instantiate `new OpenIabHelper` and call `helper.startSetup()`.
 When setup is done call `helper.queryInventory()`
     ```java
