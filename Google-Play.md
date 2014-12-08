@@ -54,6 +54,8 @@ To do it, create ```OpenIabHelper``` with **VERIFY_SKIP** option and no public k
 
 # Test
 
+Google instructions https://developer.android.com/google/play/billing/billing_testing.html    
+
 To test .apk, please ensure that 
 
 * for Google Play environment
