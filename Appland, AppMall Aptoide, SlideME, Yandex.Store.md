@@ -37,6 +37,7 @@ It is a general instruction how to support the Open Stores. For more specific in
 
         - your .apk is submitted to the Developer Console
         - versionCode in AndroidManifest.xml of your .apk is equal to versionCode of .apk submitted to the Developer   Console
+        - you are logged in
 
 * For OpenIAB 
 
