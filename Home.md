@@ -27,6 +27,9 @@ Currently there are alreay 5 stores that support the Open API: <a href="http://s
 * [Nokia Store] (How-To-support-Nokia-Store#test)
 * [Samsung Apps](How-To-support-Samsung-Apps#test)
 
+### IDE
+* [Android Studio](Android-Studio-Instructions)
+
 ### FAQ
 [The most popular questions and issues](https://github.com/onepf/OpenIAB/wiki/FAQ)
 
