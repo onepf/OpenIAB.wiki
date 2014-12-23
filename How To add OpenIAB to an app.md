@@ -4,7 +4,7 @@
 
     Or:
     * Download latest release JAR on https://github.com/onepf/OpenIAB/releases page.
-    * Download dependencies: [fortumo-in-app-9.1.2.jar](https://github.com/onepf/OPF-mvn-repo/raw/master/com/braintree/fortumo-in-app/9.1.2/fortumo-in-app-9.1.2.jar) and [in-app-purchasing-2.0.0.jar](https://github.com/onepf/OPF-mvn-repo/raw/master/com/amazon/in-app-purchasing/2.0.0/in-app-purchasing-2.0.0.jar)
+    * Download dependencies: [fortumo-in-app-9.1.2.jar](https://github.com/onepf/OPF-mvn-repo/raw/master/com/braintree/fortumo-in-app/9.1.2/fortumo-in-app-9.1.2.jar) and [in-app-purchasing-2.0.1.jar](https://github.com/onepf/OPF-mvn-repo/raw/master/com/amazon/in-app-purchasing/2.0.1/in-app-purchasing-2.0.1.jar)
 
     Or use Gradle: 
     * Add repository to resolve third party dependencies:
