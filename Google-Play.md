@@ -1,4 +1,44 @@
-# In the Code
+## General Info
+<table>
+<tr>
+  <th>Parameter</th>
+  <th>Value</th>
+</tr>
+<tr>
+  <td>Registration URL</td>
+  <td><a href="https://play.google.com/apps/publish/">https://play.google.com/apps/publish/</a></td>
+</tr>
+<tr>
+  <td>Distribution agreement URL</td>
+  <td><a href="http://play.google.com/intl/ALL_en/about/developer-distribution-agreement.html">http://play.google.com/intl/ALL_en/about/developer-distribution-agreement.html</a></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/onepf/AppDF">AppDF</a> ID</td>
+  <td>google</td>
+</tr>
+<tr>
+  <td>Registration fee</td>
+  <td>$25</td>
+</tr>
+<tr>
+  <td>Content premoderation</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>Client Application</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>In-App Purchase Support</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>License verification support</td>
+  <td>Yes</td>
+</tr>
+</table>
+# Adding In-App Purchases
+## In the Code
 
 1. Add the corresponding billing permission
 
@@ -52,7 +92,7 @@ To do it, create ```OpenIabHelper``` with **VERIFY_SKIP** option and no public k
      -keep class com.android.vending.billing.**
      ```
 
-# Test
+## Test
 
 Google instructions https://developer.android.com/google/play/billing/billing_testing.html    
 
