@@ -18,7 +18,7 @@
     ```
     * Add dependency:
     ```groovy
-    compile 'org.onepf:openiab:0.9.8.2'
+    compile 'org.onepf:openiab:0.9.8.4'
     ```
 
 2. Map Google Play SKUs to Yandex/Amazon/etc SKUs like this:
