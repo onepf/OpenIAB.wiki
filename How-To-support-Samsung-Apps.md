@@ -40,3 +40,6 @@ To test your .apk with SamsungApps
     # install for SamsungApps:
     adb install -i com.sec.android.app.samsungapps /path/to/YourApp.apk
     ```
+    ```java
+    SamsungApps.isSamsungTestMode = true
+    ```
