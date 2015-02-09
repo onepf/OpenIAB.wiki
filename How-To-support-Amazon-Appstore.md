@@ -53,4 +53,4 @@ To test .apk with Amazon App Tester
     adb install -i com.amazon.venezia /path/to/YourApp.apk
     ```
 
-[Amazon recommendations](https://developer.amazon.com/appsandservices/solutions/platforms/webapps/docs/testing-iap.html)
+We also recommend you to read [Amazon recommendations](https://developer.amazon.com/appsandservices/solutions/platforms/webapps/docs/testing-iap.html)
