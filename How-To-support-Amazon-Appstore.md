@@ -39,11 +39,11 @@ Remember, the SKUs must be unique across your Amazon developer account.
 
 # Test
 
-To test .apk with Amazon SDK Tester
+To test .apk with Amazon App Tester
 
 * for Amazond Tester environment
 
-    - Download and install Amazon SDK Tester from Amazon website
+    - Download and install Amazon App Tester from Amazon website
     - Download JSON with in-app products from Amazon Developer Console and put JSON with in-app products to /mnt/sdcard
 
 * for OpenIAB
