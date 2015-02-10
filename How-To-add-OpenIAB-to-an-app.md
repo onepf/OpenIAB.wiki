@@ -20,6 +20,15 @@
     ```groovy
     compile 'org.onepf:openiab:0.9.8.4'
     ```
+    * Add Amazon and Fortumo dependencies if required (other stores are integrated into the library)
+    ```groovy
+    // Amazon AppStore
+    compile 'com.amazon:in-app-purchasing:2.0.1'
+    // Fortumo SDK
+    compile 'com.braintree:fortumo-in-app:9.1.2'
+    ```
+}
+
 
 2. Map Google Play SKUs to Yandex/Amazon/etc SKUs like this:
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/InAppConfig.java#L63 
