@@ -109,3 +109,5 @@ To test .apk, please ensure that
     # install for Google Play:
     adb install -i com.android.vending /path/to/YourApp.apk
     ```
+
+## Useful Links
