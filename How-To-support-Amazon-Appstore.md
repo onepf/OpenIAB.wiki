@@ -1,7 +1,7 @@
-#Known issues
+##Known issues
 **Amazon IAP SDK doesn't work on Android 5.0+ due to technical issues of Amazon IAP SDK**
 
-# In the Code
+## In the Code
 
 1. In the AndroidManifest.xml declare the receiver
 
@@ -37,7 +37,7 @@ Remember, the SKUs must be unique across your Amazon developer account.
 
 4. If OpenIAB is added as library project, the build path should contain Amazon SDK in-app-purchasing-2.0.0.jar.
 
-# Test
+## Test
 
 To test .apk with Amazon App Tester
 
@@ -54,3 +54,6 @@ To test .apk with Amazon App Tester
     ```
 
 We also recommend you to read [Amazon instructions](https://developer.amazon.com/appsandservices/solutions/platforms/webapps/docs/testing-iap.html).
+
+
+## Useful Links
