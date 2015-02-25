@@ -123,7 +123,7 @@ https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org
 When the user requests purchase of an item, call  `helper.launchPurchaseFlow()`
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L265
 and handle the results with the listener
-https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L375
+https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L377
 
 7. If the user has purchased a consumable item, call  ``` helper.consume() ```
 to remove it from the inventory. If it is not removed from the inventory, 
