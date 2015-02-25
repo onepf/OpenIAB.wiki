@@ -1,4 +1,5 @@
-# Adding In-App Purchases
+**OpenIAB supports only In-app Billing Version 3 API.**
+
 ## In the Code
 
 1. Add the corresponding billing permission
@@ -78,3 +79,9 @@ To test .apk, please ensure that
 * [OpenIAB Unity closed issues](https://github.com/onepf/OpenIAB-Unity-Plugin/issues?q=is%3Aissue+google+play+is%3Aclosed)
 
 ## Useful Links
+* http://developer.android.com/google/play/billing/index.html
+* http://developer.android.com/google/play/billing/billing_overview.html
+* http://developer.android.com/google/play/billing/api.html
+* http://developer.android.com/google/play/billing/billing_best_practices.html
+* http://developer.android.com/google/play/billing/billing_testing.html
+* http://developer.android.com/google/play/billing/billing_admin.html
