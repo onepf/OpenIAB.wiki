@@ -56,7 +56,8 @@ To test .apk with Amazon App Tester
 We also recommend you to read [Amazon instructions](https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/testing-iap-2.0).
 
 ## Issues related to Amazon Appstore
-[Open issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+is%3Aopen+amazon)
+* [OpenIAB open issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+is%3Aopen+amazon)
+* [OpenIAB closed issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+amazon+is%3Aclosed)
 
 ## Useful Links
 * https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/understanding-in-app-purchasing
