@@ -107,7 +107,7 @@ When setup is done call `helper.queryInventory()`
               }
       });
     ```
-https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L211
+https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L212
 
 5. Handle the results of `helper.queryInventory()` in an inventory listener and update UI to show what was purchased
 https://github.com/onepf/OpenIAB/blob/dev/samples/trivialdrive/src/main/java/org/onepf/sample/trivialdrive/MainActivity.java#L124
