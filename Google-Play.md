@@ -1,4 +1,5 @@
-**OpenIAB supports only In-app Billing Version 3 API.**
+### **Supported version**: In-app Billing Version 3 API 
+
 
 ## In the Code
 
