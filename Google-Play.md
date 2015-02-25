@@ -1,42 +1,3 @@
-## General Info
-<table>
-<tr>
-  <th>Parameter</th>
-  <th>Value</th>
-</tr>
-<tr>
-  <td>Registration URL</td>
-  <td><a href="https://play.google.com/apps/publish/">https://play.google.com/apps/publish/</a></td>
-</tr>
-<tr>
-  <td>Distribution agreement URL</td>
-  <td><a href="http://play.google.com/intl/ALL_en/about/developer-distribution-agreement.html">http://play.google.com/intl/ALL_en/about/developer-distribution-agreement.html</a></td>
-</tr>
-<tr>
-  <td><a href="https://github.com/onepf/AppDF">AppDF</a> ID</td>
-  <td>google</td>
-</tr>
-<tr>
-  <td>Registration fee</td>
-  <td>$25</td>
-</tr>
-<tr>
-  <td>Content premoderation</td>
-  <td>No</td>
-</tr>
-<tr>
-  <td>Client Application</td>
-  <td>Yes</td>
-</tr>
-<tr>
-  <td>In-App Purchase Support</td>
-  <td>Yes</td>
-</tr>
-<tr>
-  <td>License verification support</td>
-  <td>Yes</td>
-</tr>
-</table>
 # Adding In-App Purchases
 ## In the Code
 
@@ -109,5 +70,11 @@ To test .apk, please ensure that
     # install for Google Play:
     adb install -i com.android.vending /path/to/YourApp.apk
     ```
+
+## Issues related to Google Play
+* [OpenIAB open issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+is%3Aopen+google+play)
+* [OpenIAB closed issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+google+play+is%3Aclosed)
+* [OpenIAB Unity open issues](https://github.com/onepf/OpenIAB-Unity-Plugin/issues?q=is%3Aissue+is%3Aopen+google+play)
+* [OpenIAB Unity closed issues](https://github.com/onepf/OpenIAB-Unity-Plugin/issues?q=is%3Aissue+google+play+is%3Aclosed)
 
 ## Useful Links
