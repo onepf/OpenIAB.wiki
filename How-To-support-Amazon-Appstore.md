@@ -57,6 +57,6 @@ We also recommend you to read [Amazon instructions](https://developer.amazon.com
 
 
 ## Useful Links
-https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/understanding-in-app-purchasing
-https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/verifying-receipts-in-iap-2.0
-https://developer.amazon.com/public/resources/development-tools/live-app-testing
+* https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/understanding-in-app-purchasing
+* https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/verifying-receipts-in-iap-2.0
+* https://developer.amazon.com/public/resources/development-tools/live-app-testing
