@@ -58,6 +58,8 @@ We also recommend you to read [Amazon instructions](https://developer.amazon.com
 ## Issues related to Amazon Appstore
 * [OpenIAB open issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+is%3Aopen+amazon)
 * [OpenIAB closed issues](https://github.com/onepf/OpenIAB/issues?q=is%3Aissue+amazon+is%3Aclosed)
+* [OpenIAB Unity open issues](https://github.com/onepf/OpenIAB-Unity-Plugin/issues?q=is%3Aissue+is%3Aopen+amazon)
+* [OpenIAB Unity closed issues](https://github.com/onepf/OpenIAB-Unity-Plugin/issues?q=is%3Aissue+amazon+is%3Aclosed)
 
 ## Useful Links
 * https://developer.amazon.com/public/apis/earn/in-app-purchasing/docs-v2/understanding-in-app-purchasing
