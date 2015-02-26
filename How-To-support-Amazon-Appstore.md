@@ -1,6 +1,3 @@
-##Known issues
-**Amazon IAP SDK doesn't work on Android 5.0+ due to technical issues of Amazon IAP SDK**
-
 ## In the Code
 
 1. In the AndroidManifest.xml declare the receiver
