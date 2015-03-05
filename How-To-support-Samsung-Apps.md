@@ -43,3 +43,6 @@ To test your .apk with SamsungApps
     ```java
     SamsungApps.isSamsungTestMode = true
     ```
+
+# Useful Links
+http://developer.samsung.com/in-app-purchase
